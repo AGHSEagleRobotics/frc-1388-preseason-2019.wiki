@@ -6,6 +6,8 @@ Components:
 * [Visual Studio Code](#vs-code)
 * [Git for Windows](#git-for-windows)
 * [TortoiseGit](#tortoisegit)
+* FRC Software - use last year's software for now?
+* Vendor Libraries (CTRE, Mindsensors) - use last year's software for now?
 
 ***
 # OpenJDK 11
@@ -73,7 +75,7 @@ Download page: https://code.visualstudio.com/download
    To install the WPILib extension:
    * Click on the ... button above the extensions search bar
    * Select "Install from VSIX..."
-   * Select the vsix file the was downloaded in the previous step and click "Install" to install the extension.
+   * Select the vsix file that was downloaded in the previous step and click "Install" to install the extension.
      After the installation finishes, click "Reload Now" to restart VS Code.
 
 ***
