@@ -3,7 +3,7 @@ These instructions are based on the documentation at http://wpilib.screenstepsli
 
 Components:
 * [OpenJDK 11](#openjdk-11)
-* [Visual Studio Code](#vs-code)
+* [VS Code](#vs-code)
 * [Git for Windows](#git-for-windows)
 * [TortoiseGit](#tortoisegit)
 * FRC Software - use last year's software for now?
@@ -12,8 +12,6 @@ Components:
 ***
 # OpenJDK 11
 Java Development Kit
-
-**## THESE STEPS HAVE NOT BEEN TESTED ##**
 
 Download page: https://jdk.java.net/11/  
 Download link: https://download.java.net/java/ga/jdk11/openjdk-11_windows-x64_bin.zip  
@@ -37,9 +35,7 @@ Installation instructions from [StackOverflow](https://stackoverflow.com/questio
    Click OK.  
    Click Apply Changes.  
 
-1. Configure the JDK in your IDE (e.g. IntelliJ or Eclipse).  
-   **## NEEDS SPECIFIC INSTRUCTIONS ##**  
-   You are set.
+You are set.
 
 To see if it worked, open up the Command Prompt and type java -version and see if it prints your newly installed JDK.
 
@@ -51,6 +47,7 @@ Visual Studio Code - Integrated Development Environment (IDE)
 
 FRC instructions: http://wpilib.screenstepslive.com/s/currentCS/m/79833/l/932382-installing-vs-code  
 Download page: https://code.visualstudio.com/download  
+    -> For programming team laptops, install the 64 bit User Installer
 
 1. Download and install VS Code.  
    _Note: VS Code version 1.25 or later is required to work properly with the WPILib plugin._
@@ -59,9 +56,9 @@ Download page: https://code.visualstudio.com/download
 
    The extensions to install are:
 
-   * For C++ coding - VS Code C++ extension
-   * For Java coding - VS Code Java extension pack
-   * For all teams - WPILib vsix file containing the extension  
+   * For C++ coding - `VS Code C++ extension`
+   * For Java coding - `VS Code Java extension pack`
+   * For all teams - `WPILib vsix file containing the extension`  
    _Note: The WPILib extension will currently issue spurious warnings if only 1 of the two languages is installed.
    If you would like to avoid this, install both regardless of coding language._
 
@@ -80,12 +77,47 @@ Download page: https://code.visualstudio.com/download
 
 ***
 # Git for Windows
-git client for windows
+Git client for windows
 
-**## Add instructions ##**
+Download the latest version of Git for Windows.  
+Download page: https://git-scm.com/download/win  
+
+Run the downloaded installer.  
+While installing, use defaults _except_:
+
+* In **Select Components**:  
+  Unselect `Windows Explorer integration`
+
+* In **Choosing the default editor used by Git**:  
+  Select `Use Visual Studio Code`
+
+* In **Configuring the line ending conversions**:  
+  Select `Checkout Windows-style, commit Unix-style line endings`  
+  (This is the default, but make sure it's set to this!)
 
 ***
 # TortoiseGit
 GUI-based git interface with a Windows-like look and feel
 
-**## Add instructions ##**
+_Note: Install [Git](#git-for-windows) **before** installing [TortoiseGit](https://tortoisegit.org/about/)_
+
+Download the latest version of TortoiseGit.  
+Download page: https://tortoisegit.org/download/  
+    -> For programming team laptops, download the 64 bit installer
+
+Run the downloaded installer.  
+While installing, use all defaults.  
+
+On the final page of the Setup Wizard, make sure `Run first start wizard` is checked, and click `Finish`.
+
+In the First Start Wizard, use defaults _except_:  
+
+* In **Configure git.exe**:  
+  Click `Check now` and make sure your git version shows up to the left of the button.  
+  -> If the version doesn't show up, Git may not be installed correctly.
+
+* In **Configure user information**:  
+  Name: `Team1388`  
+  Email: `programming@eaglerobotics.com`  
+  _Note: You should **always** check `Set author` and use your own email address when committing.
+  This user information is a default, which is required by Git._
