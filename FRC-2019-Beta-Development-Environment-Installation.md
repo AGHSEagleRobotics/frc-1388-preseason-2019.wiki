@@ -119,5 +119,5 @@ In the First Start Wizard, use defaults _except_:
 * In **Configure user information**:  
   Name: `Team1388`  
   Email: `programming@eaglerobotics.com`  
-  _Note: You should **always** check `Set author` and use your own email address when committing.
-  This user information is a default, which is required by Git._
+  _(Note: You should **always** check `Set author` and use your own email address when committing.
+  This user information is a default value, which is required by Git.)_
