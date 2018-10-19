@@ -1,5 +1,6 @@
 These are the steps to follow to install the FRC 2019 Beta development environment.
 These instructions are based on the documentation at http://wpilib.screenstepslive.com/s/currentCS/m/79833.
+There is an announcement on [Chief Delphi](https://www.chiefdelphi.com/forums/showthread.php?t=166071).
 
 Components:
 * [OpenJDK 11](#openjdk-11)
@@ -37,7 +38,7 @@ Installation instructions from [StackOverflow](https://stackoverflow.com/questio
 
 You are set.
 
-To see if it worked, open up the Command Prompt and type java -version and see if it prints your newly installed JDK.
+To see if it worked, open up the Command Prompt and type `java -version` and see if it prints your newly installed JDK.
 
 If you want to uninstall - just undo the above steps.
 
