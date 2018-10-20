@@ -8,7 +8,8 @@ Components:
 * [Git for Windows](#git-for-windows)
 * [TortoiseGit](#tortoisegit)
 * FRC Software - use [last year's software](https://github.com/AGHSEagleRobotics/frc-1388-2018/wiki/Installation-Instructions-and-Notes---FRC-2018#FRC_Software) **## NOT YET VERIFIED ##**
-* Vendor Libraries (CTRE, Mindsensors) - use [last year's software](https://github.com/AGHSEagleRobotics/frc-1388-2018/wiki/Installation-Instructions-and-Notes---FRC-2018#Motor_Controller_Libraries) **## NOT YET VERIFIED ##**
+* Vendor Libraries (CTRE, Mindsensors) - use [last year's software](https://github.com/AGHSEagleRobotics/frc-1388-2018/wiki/Installation-Instructions-and-Notes---FRC-2018#Motor_Controller_Libraries) **## NOT YET VERIFIED ##**  
+-> Mindsensors library integration is not working.  Not sure if the FRC Beta supports it yet.
 
 ***
 # OpenJDK 11
