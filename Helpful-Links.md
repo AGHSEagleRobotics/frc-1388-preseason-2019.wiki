@@ -22,3 +22,6 @@ Here is a list of sites to help you exercise your problem solving skills.
   * This site provides user submitted coding challenges that may have been asked at leading tech company interviews. It offers a variety of difficulty levels with the ability to filter by problem type. Code should be written, compiled, and run locally then submitted for a grade.
 * [Hacker Rank](https://hackerrank.com)
   * This site provides curated coding challenges that may have also been asked at leading tech company interviews. It offers a variety of diffivulty levels. Code should be written, compiled, and run locally then submitted for a grade.
+
+### WPILib Cookbook
+* [PDF](http://www.604robotics.com/wordpress/wp-content/uploads/2012/09/WPI-CookBook.pdf)
