@@ -24,4 +24,4 @@ Here is a list of sites to help you exercise your problem solving skills.
   * This site provides curated coding challenges that may have also been asked at leading tech company interviews. It offers a variety of diffivulty levels. Code should be written, compiled, and run locally then submitted for a grade.
 
 ### WPILib Cookbook
-* [PDF](http://www.604robotics.com/wordpress/wp-content/uploads/2012/09/WPI-CookBook.pdf)
+* [PDF](https://github.com/AGHSEagleRobotics/frc-1388-preseason-2019/blob/master/docs/WPI-CookBook.pdf)
