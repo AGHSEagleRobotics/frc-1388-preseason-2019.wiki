@@ -1,3 +1,17 @@
+### Java Resources
+
+Various resources to help you learn Java.
+
+* [Codecademy - Learn Java](https://www.codecademy.com/learn/learn-java/)
+* [learnjavaonline.org](https://learnjavaonline.org/)
+* [Tutorials Point - Java](https://www.tutorialspoint.com/java/)
+
+### Java Documentation
+
+Java documentation at docs.oracle.com. This link leads to the overview. Click "All Classes" to find a specific class or search using the search box.
+
+[Oracle - Java Overview](https://docs.oracle.com/en/java/javase/11/docs/api/index.html)
+
 ### Java Programming Cheatsheet
 
 Fairly thorough and succinct information about Java. This can be read from top to bottom but there is no navigation so it must be searched for specific information.
