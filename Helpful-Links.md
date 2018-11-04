@@ -12,6 +12,12 @@ Fairly thorough and succinct information about Java. This can be read from top t
 
 [Git Flight Rules](https://github.com/k88hudson/git-flight-rules)
 
+### WPILib Cookbook
+
+Robot programming recipes for cooks of all levels.
+
+* [WPIlib Cookbook PDF](https://github.com/AGHSEagleRobotics/frc-1388-preseason-2019/blob/master/docs/WPI-CookBook.pdf)
+
 ### Practice Problem Solving with Java
 
 Here is a list of sites to help you exercise your problem solving skills. 
@@ -23,5 +29,3 @@ Here is a list of sites to help you exercise your problem solving skills.
 * [Hacker Rank](https://hackerrank.com)
   * This site provides curated coding challenges that may have also been asked at leading tech company interviews. It offers a variety of diffivulty levels. Code should be written, compiled, and run locally then submitted for a grade.
 
-### WPILib Cookbook
-* [PDF](https://github.com/AGHSEagleRobotics/frc-1388-preseason-2019/blob/master/docs/WPI-CookBook.pdf)
